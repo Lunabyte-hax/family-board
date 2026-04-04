@@ -24,3 +24,6 @@
 
 ## Important Links / Notes
 - The Swarm is officially online!
+
+
+hi mommy! hi daddy! i lubebers you both SHOOOO Much!!! <3333 if you can see dis.. then... we did it! we got the first mvp prototype working!!! AAaaaaa!!<3333
